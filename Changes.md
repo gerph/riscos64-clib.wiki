@@ -13,6 +13,12 @@ Internal and design changes are not documented here, unless they impact the beha
 
 
 
+## [UNRELEASED]
+
+### Changed
+- docs: Project name changed to `riscos64-clib`.
+
+
 ## 0.17 (01 Aug 2025)
 
 ### Added
@@ -21,7 +27,7 @@ Internal and design changes are not documented here, unless they impact the beha
 - builtins: New implementation of `__multf3`, `__divtf3`, `__floatunditf`, `__floatunsitf`, `__fixunstfdi`, `__trunctfsf2`
 - math: New implementation of `ldexpl`, `scalbnl`, `copysignl`
 - string: New implementation of `strtold`, `strtoll`, `stroull`
-- kernel: New implementation of `_kernel_osbyte`, `_kernel_fpavailable()`.
+- kernel: New implementation of `_kernel_osbyte`, `_kernel_fpavailable`.
 
 ### Changed
 - kernel: `kernel.h` includes beter documentation of functions.
@@ -33,7 +39,7 @@ Internal and design changes are not documented here, unless they impact the beha
 - stdio: `puts` no longer crashes when `stdout` is sent to an output file.
 - tests: `test_printf2` now reports failure status.
 - kernel: `_kernel_last_oserror` is now set properly for `_kernel_osargs`, `_kernel_osfind` (and thus `fopen`), `_kernel_osword`, `_kernel_osgbpb`, `_kernel_oswrch`
-- kernel: `_kernel_hostos()` no longer calls `OS_CLI` (previously the wrong SWI was called).
+- kernel: `_kernel_hostos` no longer calls `OS_CLI` (previously the wrong SWI was called).
 
 
 ## 0.16 (12 Jul 2025)

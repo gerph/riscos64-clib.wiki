@@ -17,6 +17,7 @@ Internal and design changes are not documented here, unless they impact the beha
 
 ### Changed
 - docs: Project name changed to `riscos64-clib`.
+- linking: Overlong function names are now truncated in signatures, rather than having their name omitted entirely.
 
 
 ## 0.17 (01 Aug 2025)
@@ -287,7 +288,7 @@ Internal and design changes are not documented here, unless they impact the beha
 - linking: Added an option for adding function signatures to the binaries.
 
 ### Changed
-- linking: Improved AArch64 AIF header, to allow it to generate errors on 3-bit systems.
+- linking: Improved AArch64 AIF header, to allow it to generate errors on 32-bit systems.
 
 
 ## 0.01 (06 Jun 2024)

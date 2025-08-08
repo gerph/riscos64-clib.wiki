@@ -30,6 +30,7 @@ Internal and design changes are not documented here, unless they impact the beha
 - backtrace: Checks for address range of parameters, to identify corrupt stacks.
 
 ### Fixed
+- stdio: Fix for fgets failing to include the trailing newline in the read line.
 - stdio: Fix for `freopen` on stdin, stdout, or stderr causing a backtrace.
 
 

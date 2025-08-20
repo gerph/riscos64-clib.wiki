@@ -24,7 +24,11 @@ Internal and design changes are not documented here, unless they impact the beha
 
 ### Changed
 - docs: Project name changed to `riscos64-clib`.
+- docs: riscos64-mkreloc now includes documentation for the relocation table format.
 - linking: Overlong function names are now truncated in signatures, rather than having their name omitted entirely.
+- linking: R/W regions within absolutes and modules are now aligned to a page boundary.
+- linking: Relocation table will now be created in a compact format so that it takes less space for most binaries.
+- linking: Relocation code may be replaced by creating a routine `__RelocCode`.
 - clib: The error handler now reports a backtrace when it is called.
 - time: Reading lines or characters from `stdin` now freezes the `clock()`.
 - backtrace: Checks for address range of parameters, to identify corrupt stacks.

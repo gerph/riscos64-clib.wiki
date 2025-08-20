@@ -16,6 +16,7 @@ Internal and design changes are not documented here, unless they impact the beha
 ## [UNRELEASED]
 
 ### Added
+- clib: Added support for constructor/destructor calls within the C library operations.
 - stdio: `open_memstream` is now implemented (a POSIX function).
 - stdio: The magic `:tt` filename is now supported to reopen the console handles.
 - stdio: `fopen` now supports appending to files with the `a` mode.
@@ -35,6 +36,7 @@ Internal and design changes are not documented here, unless they impact the beha
 
 ### Fixed
 - stdio: Fix for fgets failing to include the trailing newline in the read line.
+- stdio: `printf`/`sprintf`/`fprintf` now does nothing when supplied with `NULL` as the format string (previously crashed).
 - kernel: Ensured that the SWIs are correctly flagged as functions in assembler.
 - linking: More fixes for the relocation table, now allowing the relocation of symbols referencing the .rodata section, and references from the .data.rel.ro section.
 - stdio: Fix for `freopen` on stdin, stdout, or stderr causing a backtrace.

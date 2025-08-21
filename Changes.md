@@ -22,6 +22,7 @@ Internal and design changes are not documented here, unless they impact the beha
 - stdio: `fopen` now supports appending to files with the `a` mode.
 - clib: Commands now support redirection when supplied on the command line.
 - backtrace: Fix for hex conversion of 0 values not being aligned.
+- stdlib: `system` can now handle `chain:` type calls (but not `call:` type calls).
 
 ### Changed
 - docs: Project name changed to `riscos64-clib`.
@@ -40,6 +41,7 @@ Internal and design changes are not documented here, unless they impact the beha
 - kernel: Ensured that the SWIs are correctly flagged as functions in assembler.
 - linking: More fixes for the relocation table, now allowing the relocation of symbols referencing the .rodata section, and references from the .data.rel.ro section.
 - stdio: Fix for `freopen` on stdin, stdout, or stderr causing a backtrace.
+- string: `strcat` and `strncat` actually append to the string now (previously would append after the terminator).
 
 
 ## 0.17 (01 Aug 2025)

@@ -17,6 +17,7 @@ Internal and design changes are not documented here, unless they impact the beha
 
 ### Added
 - clib: Added support for constructor/destructor calls within the C library operations.
+- kernel: `_kernel_osbget` is now implemented.
 - stdio: `open_memstream` is now implemented (a POSIX function).
 - stdio: The magic `:tt` filename is now supported to reopen the console handles.
 - stdio: `fopen` now supports appending to files with the `a` mode.
@@ -31,6 +32,8 @@ Internal and design changes are not documented here, unless they impact the beha
 - linking: R/W regions within absolutes and modules are now aligned to a page boundary.
 - linking: Relocation table will now be created in a compact format so that it takes less space for most binaries.
 - linking: Relocation code may be replaced by creating a routine `__RelocCode`.
+- stdio: EOF should now be handled more reliably, and remains sticky after being detected.
+- stdio: `clearerr` will now clear the EOF state (although we still don't support error states).
 - clib: The error handler now reports a backtrace when it is called.
 - time: Reading lines or characters from `stdin` now freezes the `clock()`.
 - backtrace: Checks for address range of parameters, to identify corrupt stacks.

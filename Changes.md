@@ -13,6 +13,15 @@ Internal and design changes are not documented here, unless they impact the beha
 
 
 
+## [UNRELEASED]
+
+### Added
+- kernel: `_kernel_raise_error` is now implemented.
+
+### Changed
+- stdlib: `atexit` now handles 32 registered functions (previously only handled 8).
+
+
 ## 0.18 (21 Aug 2025)
 
 ### Added

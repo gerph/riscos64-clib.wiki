@@ -21,6 +21,9 @@ Internal and design changes are not documented here, unless they impact the beha
 ### Changed
 - stdlib: `atexit` now handles 32 registered functions (previously only handled 8).
 
+### Fixed
+- kernel: `_kernel_osfile` and `__osfile2`/`__osfile3` now call the correct SWI (previously called `OS_Args`).
+
 
 ## 0.18 (21 Aug 2025)
 

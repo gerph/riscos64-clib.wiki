@@ -13,7 +13,7 @@ Internal and design changes are not documented here, unless they impact the beha
 
 
 
-## [UNRELEASED]
+## 0.19 (04 Oct 2025)
 
 ### Added
 - kernel: `_kernel_raise_error` is now implemented.

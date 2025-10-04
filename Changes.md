@@ -30,6 +30,7 @@ Internal and design changes are not documented here, unless they impact the beha
 
 ### Fixed
 - kernel: `_kernel_osfile` and `__osfile2`/`__osfile3` now call the correct SWI (previously called `OS_Args`).
+- linking: Hidden symbols are now recognised and not faulted.
 
 
 ## 0.18 (21 Aug 2025)

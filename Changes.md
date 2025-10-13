@@ -13,6 +13,12 @@ Internal and design changes are not documented here, unless they impact the beha
 
 
 
+## [UNRELEASED]
+
+### Fixed
+- tools: `robuild64` environment has been fixed now so that it's possible to use much more easily.
+
+
 ## 0.19 (04 Oct 2025)
 
 ### Added

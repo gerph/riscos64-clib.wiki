@@ -13,6 +13,12 @@ Internal and design changes are not documented here, unless they impact the beha
 
 
 
+## [UNRELEASED]
+
+### Fixed
+- stdlib: `rand()` no longer returns the same value on every call.
+
+
 ## 0.20 (13 Oct 2025)
 
 ### Fixed

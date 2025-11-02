@@ -13,7 +13,7 @@ Internal and design changes are not documented here, unless they impact the beha
 
 
 
-## [UNRELEASED]
+## 0.21 (02 Nov 2025)
 
 ### Added
 - maths: `frexp`, `frexpf`, `frexpl` functions.

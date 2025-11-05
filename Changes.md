@@ -13,6 +13,15 @@ Internal and design changes are not documented here, unless they impact the beha
 
 
 
+## [UNRELEASED]
+
+### Added
+- stdlib: `mktemp` now implemented.
+
+### Changed
+- linking: `riscos64-addsignatures` now trims the `.hidden ` labels from hidden symbols.
+
+
 ## 0.21 (02 Nov 2025)
 
 ### Added

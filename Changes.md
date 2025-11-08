@@ -13,7 +13,7 @@ Internal and design changes are not documented here, unless they impact the beha
 
 
 
-## [UNRELEASED]
+## 0.22 (08 Nov 2025)
 
 ### Added
 - stdlib: `mktemp` now implemented.

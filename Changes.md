@@ -17,6 +17,7 @@ Internal and design changes are not documented here, unless they impact the beha
 
 ### Fixed
 - signal: Update signal to have an alias of `__sysv_signal` to satisfy renamed symbols.
+- linking: The `.internal` symbol prefix is now ignored, just like the `.hidden` prefix.
 
 
 ## 0.22 (08 Nov 2025)

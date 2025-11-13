@@ -13,6 +13,12 @@ Internal and design changes are not documented here, unless they impact the beha
 
 
 
+## [UNRELEASED]
+
+### Fixed
+- signal: Update signal to have an alias of `__sysv_signal` to satisfy renamed symbols.
+
+
 ## 0.22 (08 Nov 2025)
 
 ### Added

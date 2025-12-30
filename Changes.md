@@ -15,6 +15,10 @@ Internal and design changes are not documented here, unless they impact the beha
 
 ## [UNRELEASED]
 
+### Security
+- kernel: `_kernel_call` is now implemented.
+- callx: `_callx`, like `_swix` is now implemented.
+
 ### Added
 - math: `sincos` and `sincosf` are now implemented.
 

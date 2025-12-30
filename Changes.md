@@ -13,7 +13,7 @@ Internal and design changes are not documented here, unless they impact the beha
 
 
 
-## [UNRELEASED]
+## 0.23 (30 Dec 2025)
 
 ### Security
 - kernel: `_kernel_call` is now implemented.
@@ -29,7 +29,7 @@ Internal and design changes are not documented here, unless they impact the beha
 - signal: Update signal to have an alias of `__sysv_signal` to satisfy renamed symbols.
 - linking: The `.internal` symbol prefix is now ignored, just like the `.hidden` prefix.
 - stdio: `fgets` now reads a full line for file handles (previously would read only a single character).
-- stdio: `sscanf` now handles literal charactesr (previously would fail to skip over them).
+- stdio: `sscanf` now handles literal characters (previously would fail to skip over them).
 
 
 ## 0.22 (08 Nov 2025)

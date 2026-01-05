@@ -13,6 +13,12 @@ Internal and design changes are not documented here, unless they impact the beha
 
 
 
+## [UNRELEASED]
+
+### Changed
+- stdio: `printf` now handles `%u` as a 32-bit value.
+
+
 ## 0.23 (30 Dec 2025)
 
 ### Security

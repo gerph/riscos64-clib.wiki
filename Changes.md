@@ -13,7 +13,7 @@ Internal and design changes are not documented here, unless they impact the beha
 
 
 
-## [UNRELEASED]
+## 0.25 (15 Feb 2026)
 
 ### Changed
 - stdio: `printf` now handles `%u` as a 32-bit value.
@@ -25,6 +25,7 @@ Internal and design changes are not documented here, unless they impact the beha
 - stdio: `sscanf` now handles parameter widths `h`, `hh`, `l`, `ll`, `z`, `j`, and `t`.
 - stdio: `sscanf` now handles skipped conversions.
 - swis: Guards added to the `swis.h` header.
+- stdio: `printf` family of functions now handle FP formatting.
 
 
 ## 0.23 (30 Dec 2025)

@@ -13,6 +13,12 @@ Internal and design changes are not documented here, unless they impact the beha
 
 
 
+## [UNRELEASED]
+
+### Changed
+- kernel: The `_kernel_*` typedefs now have structure names.
+
+
 ## 0.25 (15 Feb 2026)
 
 ### Changed

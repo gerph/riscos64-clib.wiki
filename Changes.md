@@ -17,6 +17,7 @@ Internal and design changes are not documented here, unless they impact the beha
 
 ### Changed
 - kernel: The `_kernel_*` typedefs now have structure names.
+- kernel: Register widths are now defined for the SWI calls.
 
 
 ## 0.25 (15 Feb 2026)

@@ -13,7 +13,7 @@ Internal and design changes are not documented here, unless they impact the beha
 
 
 
-## 0.27 (15 May 2026)
+## 0.26 (15 May 2026)
 
 ### Added
 - libsupc++: `libsupc++` is now supplied as part of the build.

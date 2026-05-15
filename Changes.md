@@ -13,7 +13,7 @@ Internal and design changes are not documented here, unless they impact the beha
 
 
 
-## [UNRELEASED]
+## 0.27 (15 May 2026)
 
 ### Fixed
 - libsupc++: Fix for the failure to link when allocators used (outline atomics using LSE).

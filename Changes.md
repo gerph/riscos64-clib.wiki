@@ -13,7 +13,7 @@ Internal and design changes are not documented here, unless they impact the beha
 
 
 
-## [UNRELEASED]
+## 0.28 (25 May 2026)
 
 ### Fixed
 - stdio: `sprintf` with an empty format string now returns a single terminator, rather than leaving the buffer unchanged.

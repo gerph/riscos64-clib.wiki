@@ -13,6 +13,12 @@ Internal and design changes are not documented here, unless they impact the beha
 
 
 
+## [UNRELEASED]
+
+### Fixed
+- stdio: Fix for `%p` formatting producing only 32-bit values.
+
+
 ## 0.28 (25 May 2026)
 
 ### Fixed

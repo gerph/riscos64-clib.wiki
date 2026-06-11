@@ -17,6 +17,7 @@ Internal and design changes are not documented here, unless they impact the beha
 
 ### Fixed
 - stdio: Fix for `%p` formatting producing only 32-bit values.
+- stdlib: `calloc` now zeros the entire memory region, not just the first `size` bytes.
 
 
 ## 0.28 (25 May 2026)

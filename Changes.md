@@ -13,7 +13,7 @@ Internal and design changes are not documented here, unless they impact the beha
 
 
 
-## [UNRELEASED]
+## 0.29 (12 Jun 2026)
 
 ### Changed
 - linking: When creating relocations, `riscos64-mkreloc` now accepts symbols starting with numbers to work with rust.

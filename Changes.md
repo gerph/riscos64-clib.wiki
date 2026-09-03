@@ -13,7 +13,7 @@ Internal and design changes are not documented here, unless they impact the beha
 
 
 
-## [UNRELEASED]
+## 0.31 (03 Sep 2026)
 
 ### Changed
 - linking: Fix for rust linkage failing with recent compiler libs.
